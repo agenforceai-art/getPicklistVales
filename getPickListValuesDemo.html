@@ -1,0 +1,18 @@
+<template>
+    <lightning-card title="Get Picklist Values Demo" icon-name="custom:custom14">
+        <div class="slds-m-around_medium">
+            <template if:true={industryOptions}>
+            <lightning-combobox
+            name="Industry"
+            label="Industry"
+            value={selectedIndustry}
+            placeholder="Select Industry"
+            options={industryOptions}
+            onchange={handleChange} ></lightning-combobox>
+            </template>
+            <p>Selected value is: {selectedIndustry}</p>
+        </div>
+
+
+</div></lightning-card>
+</template>
